@@ -40,7 +40,7 @@
 
 - 완제품 HS: https://github.com/lin1118-code/HS-complete-product
 - 원재료 HS: https://github.com/davidsonny-sketch/fta-oda-hs4-model
-- VNM 분석: 저장소 확인 필요
+- RVC 위험도 분석 : https://github.com/jonghwa371/RVC-Prediction
 
 ## 현재 상태
 
