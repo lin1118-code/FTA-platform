@@ -2,10 +2,9 @@
 
 중소 화장품 수출기업의 FTA 활용 의사결정을 지원하는 통합 플랫폼. 초기 적용 시장은 베트남이다.
 
-**HS 코드 판정은 여러 분석 모듈 중 하나이며, 프로젝트의 최종 목적은 HS 코드 예측 자체가 아니다.** 제품·BOM을 입력하면 HS 분류, 원산지 기준, 관세 및 비용, 공급망 리스크를 연계 분석해 FTA 활용 가능성과 경제성을 종합적으로 판단하는 것이 목표다.
+제품정보 및 BOM을 입력하면 HS 분류, 원산지 기준, 관세 및 비용, 공급망 리스크를 연계 분석해 FTA 활용 가능성과 경제성을 종합적으로 판단하는 것이 목표다.
 
 ## 주요 기능
-
 - 기업·제품·BOM 입력 및 관리
 - 완제품 및 원재료 HS 코드 판정 모듈
 - 협정별 원산지 결정기준 조회 및 CTH/RVC 판정
@@ -15,9 +14,8 @@
 - 통합 FTA 활용 의사결정 및 보고서
 
 ## 기술 방향
-
 - Frontend: React
-- Backend: Python FastAPI
+- Backend: Python FastAPI  - 모델이 무거워서 클라우드 배포를 해야할 것 같은데...각을 보고 하는걸로 ㅠㅠ
 - Data processing: Pandas / NumPy
 - Database: 초기 개발 단계에서 SQLite, 이후 PostgreSQL 검토
 - Model integration: 독립 모델 + adapter/service + workflow orchestration
